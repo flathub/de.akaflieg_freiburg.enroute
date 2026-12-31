@@ -71,7 +71,7 @@
         {
           "type": "git",
           "url": "https://github.com/Akaflieg-Freiburg/enroute.git",
-          "commit": "212df5b1b"
+          "commit": "7395950a9"
         }
       ],
       "post-install": [
